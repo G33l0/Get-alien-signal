@@ -2,6 +2,12 @@
 
 Each version is on the Releases page with its download.
 
+## 1.3.1 (2026-12-13)
+
+- Now on Linux (64-bit) and macOS (Apple Silicon), as well as Windows.
+- The health check no longer says parts of the app are missing when they
+  are built in.
+
 ## 1.3.0 (2026-12-13)
 
 The first public release.
