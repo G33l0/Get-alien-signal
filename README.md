@@ -9,10 +9,10 @@ Read what comes in, reply from the right number, move on.
 
 [![Latest release](https://img.shields.io/github/v/release/G33l0/Get-alien-signal?label=latest&color=39ff14&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/G33l0/Get-alien-signal/total?color=00e5ff&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases)
-![Windows 10 and 11](https://img.shields.io/badge/Windows-10%20%7C%2011-00e5ff?labelColor=070b09)
+![Systems](https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20macOS-00e5ff?labelColor=070b09)
 ![Price](https://img.shields.io/badge/lifetime-%2499-39ff14?labelColor=070b09)
 
-**[Download 1.3.0](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
+**[Download 1.3.1](#download)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
 
 <br>
 
@@ -59,16 +59,22 @@ and your texts stay on your machine.
 
 ## Download
 
-**Alien Signal 1.3.0** for Windows 10 and 11, 64-bit.
+**Alien Signal 1.3.1**: Windows · Linux · macOS
 
-| | |
-|---|---|
-| This version | **[AlienSignal-1.3.0-windows.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip)** |
-| Always the newest | <https://github.com/G33l0/Get-alien-signal/releases/latest> |
-| Every version | [Releases page](https://github.com/G33l0/Get-alien-signal/releases), or [the list below](#all-versions) |
+| System | Runs on | Download |
+|---|---|---|
+| **Windows** | Windows 10 and 11, 64-bit | [AlienSignal-1.3.1-windows.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) |
+| **Linux** | 64-bit (x86-64) with glibc 2.35 or newer: Ubuntu 22.04+, Debian 12+, Fedora 36+ | [AlienSignal-1.3.1-linux-x64.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) |
+| **macOS** | Apple Silicon Macs (M1 and newer) | [AlienSignal-1.3.1-macos-arm64.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
 
-Inside the zip: `AlienSignal.exe`, a narrated walkthrough video (about
-5 minutes), the licence agreement and the third-party notices.
+Always the newest: <https://github.com/G33l0/Get-alien-signal/releases/latest>.
+Every version is on the [Releases page](https://github.com/G33l0/Get-alien-signal/releases)
+and in [the list below](#all-versions).
+
+Each zip holds the app (`AlienSignal.exe` on Windows, `AlienSignal` on Linux
+and macOS), a narrated walkthrough video (about 5 minutes), the licence
+agreement and the third-party notices. It's a single file, with nothing to
+install.
 
 ## Price
 
@@ -98,10 +104,15 @@ working offline for up to 30 days.
 
 ## Setting it up
 
-1. Unzip it into its own folder, for example `C:\AlienSignal`.
-2. Open `AlienSignal.exe`. Windows may show "Windows protected your PC",
-   because the app is new and not code-signed yet. Click **More info**, then
-   **Run anyway**.
+1. Unzip it into a folder of its own.
+2. Start it:
+   - **Windows:** open `AlienSignal.exe`. If Windows shows "Windows protected
+     your PC", click **More info**, then **Run anyway**.
+   - **Linux:** in a terminal, in that folder, run `./AlienSignal`.
+   - **macOS:** in Terminal, in that folder, run `./AlienSignal`. The first
+     time, macOS may block it because it was downloaded. Allow it under
+     **System Settings > Privacy & Security > Open Anyway**, or run
+     `xattr -d com.apple.quarantine AlienSignal` once.
 3. Activate it with your licence token.
 4. Watch the walkthrough video. It goes step by step through adding your
    Telnyx API key, your messaging profile and your number. After that,
@@ -122,24 +133,26 @@ working offline for up to 30 days.
 No. Alien Signal replies to texts you've received. It doesn't do cold
 outreach or mass texting.
 
-**Does my PC need to stay on?**
+**Does my computer need to stay on?**
 Only while you want texts to arrive live. With the free cloud relay set up,
 texts are held for 7 days and show up next time you open the app.
 
-**Mac, Linux or Android?**
-The download is Windows only for now.
+**Android?**
+Not as a download yet. Message me if you'd like to run it in Termux.
 
-**New PC?**
+**New computer?**
 A licence is tied to one device. Message me with your new device code.
 
 ## All versions
 
-| Version | Released | Download |
-|---|---|---|
-| [1.3.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.0) | 2026-12-13 | [AlienSignal-1.3.0-windows.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip) |
+| Version | Released | Windows | Linux | macOS |
+|---|---|---|---|---|
+| [1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | 2026-12-13 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
+| [1.3.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.0) | 2026-12-13 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip) | - | - |
 
-Each release lists the zip's SHA-256. To check yours in PowerShell:
-`Get-FileHash .\AlienSignal-*.zip`
+Each release lists every zip's SHA-256. To check yours: `Get-FileHash
+.\AlienSignal-*.zip` in PowerShell, `sha256sum AlienSignal-*.zip` on Linux,
+or `shasum -a 256 AlienSignal-*.zip` on macOS.
 
 ## What's new
 
