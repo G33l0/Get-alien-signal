@@ -78,7 +78,7 @@ install.
 
 ## Price
 
-### $99, one time
+### $49, one time
 
 That's the launch price for the first 100 licences.
 
