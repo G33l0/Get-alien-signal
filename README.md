@@ -10,7 +10,7 @@ Read what comes in, reply from the right number, move on.
 [![Latest release](https://img.shields.io/github/v/release/G33l0/Get-alien-signal?label=latest&color=39ff14&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/G33l0/Get-alien-signal/total?color=00e5ff&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases)
 ![Systems](https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20macOS-00e5ff?labelColor=070b09)
-![Price](https://img.shields.io/badge/lifetime-%2499-39ff14?labelColor=070b09)
+![Price](https://img.shields.io/badge/one%20time-US%2449-39ff14?labelColor=070b09)
 
 **[Download 1.3.1](#download)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
 
@@ -78,16 +78,15 @@ install.
 
 ## Price
 
-### $49, one time
-
-That's the launch price for the first 100 licences.
+### US$49, one time
 
 - One licence for one device
 - Every future update included
 - No subscription
 
-Telnyx (your numbers and texts) and Cloudflare (optional) are your own
-accounts and bill you separately.
+US$49 pays for Alien Signal only. You bring your own Telnyx account, and
+it bills you directly for your numbers, texts and hosted messaging. Cloudflare
+(optional) is your own account too.
 
 ## Get a licence
 
