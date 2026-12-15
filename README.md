@@ -4,15 +4,16 @@
 
 # Alien Signal
 
-**Your Telnyx texts, in a terminal.**
-Read what comes in, reply from the right number, move on.
+**Your business texts, in a terminal.**
+Telnyx or Bandwidth. Read what comes in, reply from the right number, move on.
 
 [![Latest release](https://img.shields.io/github/v/release/G33l0/Get-alien-signal?label=latest&color=39ff14&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases/latest)
 [![Downloads](https://img.shields.io/github/downloads/G33l0/Get-alien-signal/total?color=00e5ff&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases)
 ![Systems](https://img.shields.io/badge/runs%20on-Windows%20%7C%20Linux%20%7C%20macOS-00e5ff?labelColor=070b09)
 ![Price](https://img.shields.io/badge/one%20time-US%2449-39ff14?labelColor=070b09)
+![README views](https://alien-signal-views.iamg2-career.workers.dev/badge/get-alien-signal.svg)
 
-**[Download 1.3.1](#download)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
+**[Download 2.0.0](#download)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
 
 <br>
 
@@ -22,10 +23,10 @@ Read what comes in, reply from the right number, move on.
 
 ---
 
-Alien Signal runs on your own Telnyx account and your own numbers. Texts
-land in the inbox as they arrive. Open one, then reply or ignore it. The
-reply goes out from the number they texted, and the whole thread stays
-together in Conversations.
+Alien Signal runs on your own Telnyx or Bandwidth account and your own
+numbers. Texts land in the inbox as they arrive. Open one, then reply or
+ignore it. The reply goes out from the number they texted, through that
+number's own provider, and the whole thread stays together in Conversations.
 
 There's no website to log in to and no monthly fee to me. You pay once,
 and your texts stay on your machine.
@@ -45,7 +46,12 @@ and your texts stay on your machine.
 
 - Receives by itself while open, through a Cloudflare tunnel it starts
   for you (included in the download)
+- Telnyx, Bandwidth, or both, each with its own keys and numbers
 - Several numbers, each with its own owner and inbox
+- New Message: text someone first, one person at a time
+- Hosted numbers: check if a landline can get texting, keep its LOA,
+  and follow the order
+- Optional SMPP, if your provider gives you an account
 - Search, contacts and conversation export
 - Auto-replies with STOP/START opt-outs and daily limits
 - Optional free cloud relay, so texts still arrive while it's closed
@@ -59,13 +65,13 @@ and your texts stay on your machine.
 
 ## Download
 
-**Alien Signal 1.3.1**: Windows · Linux · macOS
+**Alien Signal 2.0.0**: Windows · Linux · macOS
 
 | System | Runs on | Download |
 |---|---|---|
-| **Windows** | Windows 10 and 11, 64-bit | [AlienSignal-1.3.1-windows.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) |
-| **Linux** | 64-bit (x86-64) with glibc 2.35 or newer: Ubuntu 22.04+, Debian 12+, Fedora 36+ | [AlienSignal-1.3.1-linux-x64.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) |
-| **macOS** | Apple Silicon Macs (M1 and newer) | [AlienSignal-1.3.1-macos-arm64.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
+| **Windows** | Windows 10 and 11, 64-bit | [AlienSignal-2.0.0-windows.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-windows.zip) |
+| **Linux** | 64-bit (x86-64) with glibc 2.35 or newer: Ubuntu 22.04+, Debian 12+, Fedora 36+ | [AlienSignal-2.0.0-linux-x64.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-linux-x64.zip) |
+| **macOS** | Apple Silicon Macs (M1 and newer) | [AlienSignal-2.0.0-macos-arm64.zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-macos-arm64.zip) |
 
 Always the newest: <https://github.com/G33l0/Get-alien-signal/releases/latest>.
 Every version is on the [Releases page](https://github.com/G33l0/Get-alien-signal/releases)
@@ -84,9 +90,9 @@ install.
 - Every future update included
 - No subscription
 
-US$49 pays for Alien Signal only. You bring your own Telnyx account, and
-it bills you directly for your numbers, texts and hosted messaging. Cloudflare
-(optional) is your own account too.
+US$49 pays for Alien Signal only. You bring your own Telnyx or Bandwidth
+account, and it bills you directly for your numbers, texts and hosted
+messaging. Cloudflare (optional) is your own account too.
 
 ## Get a licence
 
@@ -114,23 +120,40 @@ working offline for up to 30 days.
      `xattr -d com.apple.quarantine AlienSignal` once.
 3. Activate it with your licence token.
 4. Watch the walkthrough video. It goes step by step through adding your
-   Telnyx API key, your messaging profile and your number. After that,
+   Telnyx API key, your messaging profile and your number. Using Bandwidth?
+   Add its API credentials under **Provider Manager** instead. After that,
    Alien Signal receives texts on its own.
 
 **You'll need**
 
-- A [Telnyx](https://telnyx.com) account with a number that can send and
-  receive SMS. To reply to US numbers, carriers require 10DLC registration,
-  which you do in the Telnyx portal.
+- A [Telnyx](https://telnyx.com) or [Bandwidth](https://bandwidth.com)
+  account with a number that can send and receive SMS. For US numbers,
+  carriers require 10DLC registration, which you do with your provider.
 - An internet connection.
 - Optional: a free [Cloudflare](https://cloudflare.com) account, to keep
   receiving while the app is closed.
 
 ## Questions
 
-**Can I send bulk texts or message people first?**
-No. Alien Signal replies to texts you've received. It doesn't do cold
-outreach or mass texting.
+**Can I message people first?**
+Yes, one person at a time, from New Message. Only text people who agreed to
+hear from you. STOP opt-outs and your daily limits always apply.
+
+**Bulk texts?**
+No. There's no mass texting or cold outreach, and there won't be.
+
+**What's a hosted number?**
+A number whose calls stay with its current carrier while texting runs
+through Telnyx or Bandwidth. It's not porting: your voice service doesn't
+move. Alien Signal checks if a number qualifies, keeps the signed LOA in a
+private folder next to the app, and follows the order. Your provider
+decides; nothing is active until they say so.
+
+**Is Bandwidth tested?**
+The Bandwidth and SMPP parts were built from the providers' documentation
+and tested against recorded replies and a test SMPP server, not a live
+account yet. Telnyx is tested live. If something's off with your Bandwidth
+account, message me.
 
 **Does my computer need to stay on?**
 Only while you want texts to arrive live. With the free cloud relay set up,
@@ -146,6 +169,7 @@ A licence is tied to one device. Message me with your new device code.
 
 | Version | Released | Windows | Linux | macOS |
 |---|---|---|---|---|
+| [2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | 2026-12-15 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-macos-arm64.zip) |
 | [1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | 2026-12-13 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
 | [1.3.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.0) | 2026-12-13 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip) | - | - |
 
@@ -161,9 +185,8 @@ or `shasum -a 256 AlienSignal-*.zip` on macOS.
 
 - **More than one messaging profile.** Save several Telnyx messaging
   profiles and switch between them.
-- **Add a number from files.** Put the number, its LOA and a billing file
-  in the app's folder, and Alien Signal uploads them to Telnyx for you. The
-  number goes live once Telnyx approves it.
+- **LOA upload to Telnyx.** Telnyx hosted orders are created from the app
+  today; the LOA still goes up through the Telnyx portal.
 
 Licence holders get these free.
 
@@ -180,5 +203,9 @@ For licences, setup help or bugs, TikTok or X is quickest.
 ---
 
 <sub>Copyright © 2026 IAMG2. Alien Signal is proprietary software; see
-<code>LICENSE.txt</code> in the download. Telnyx and Cloudflare are
-trademarks of their owners; Alien Signal isn't affiliated with either.</sub>
+<code>LICENSE.txt</code> in the download. Telnyx, Bandwidth and Cloudflare
+are trademarks of their owners; Alien Signal isn't affiliated with any of
+them.</sub>
+
+<sub>The views badge counts how often GitHub loads it, not unique visitors.
+Nothing about you is stored.</sub>
