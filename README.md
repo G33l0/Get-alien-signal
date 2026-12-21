@@ -141,9 +141,10 @@ working offline for up to 30 days.
    protected your PC", click **More info**, then **Run anyway**.
 2. Open Alien Signal from the Start menu.
 3. On **Licence**, paste your licence token.
-4. On **Credentials**, add your Telnyx API key. If the terminal app is on
-   the same computer, Alien Signal offers to copy its keys; the terminal
-   keeps its own copy.
+4. On **Credentials**, add your Telnyx API key, messaging profile ID and
+   number, or your Bandwidth details. If the terminal app is on the same
+   computer, Alien Signal offers to copy its keys; the terminal keeps its
+   own copy.
 
 It needs Windows 10 (version 1809 or later) or 11, 64-bit, and the Microsoft
 Edge WebView2 Runtime for calls (already part of Windows 11).
@@ -181,7 +182,8 @@ Yes, one person at a time, from New Message. Only text people who agreed to
 hear from you. STOP opt-outs and your daily limits always apply.
 
 **Bulk texts?**
-No. There's no mass texting or cold outreach, and there won't be.
+Coming soon: one message to a list of contacts who agreed to hear from you,
+with STOP opt-outs and your provider's limits. No cold outreach.
 
 **What's a hosted number?**
 A number whose calls stay with its current carrier while texting runs
@@ -190,18 +192,9 @@ move. Alien Signal checks if a number qualifies, keeps the signed LOA in a
 private folder next to the app, and follows the order. Your provider
 decides; nothing is active until they say so.
 
-**Is Bandwidth tested?**
-The Bandwidth and SMPP parts were built from the providers' documentation
-and tested against recorded replies and a test SMPP server, not a live
-account yet. Telnyx is tested live. If something's off with your Bandwidth
-account, message me.
-
-**Is the Windows app tested?**
-It's new. Its screens and its link to the app's engine are covered by
-automated tests, and the engine is the same one the terminal app uses.
-Calls, call routing and shared organisations were built from Telnyx's
-documentation and haven't been tried on live calls yet. If something's off,
-message me.
+**Something not working?**
+Calls and call routing in the Windows app, and Bandwidth, are new. If
+something doesn't work with your account, message me and I'll sort it out.
 
 **Does my computer need to stay on?**
 Only while you want texts to arrive live. With the free cloud relay set up,
@@ -232,10 +225,10 @@ or `shasum -a 256 AlienSignal-*.zip` on macOS.
 
 ## Coming soon
 
-- **More than one messaging profile.** Save several Telnyx messaging
-  profiles and switch between them.
-- **LOA upload to Telnyx.** Telnyx hosted orders are created from the app
-  today; the LOA still goes up through the Telnyx portal.
+- **Bulk messaging.** Send one message to a list of contacts who opted in,
+  with STOP opt-outs, your daily limits and your provider's rules.
+- **Hosted numbers in the Windows app.** Check a landline, attach the signed
+  LOA and last bill, and send them to Telnyx or Bandwidth from the app.
 - **AI help in the Windows app.** Call transcripts and summaries, off until
   an admin turns them on and picks the provider.
 
