@@ -2,6 +2,24 @@
 
 Each version is on the Releases page with its download.
 
+## 3.0.0 (2026-12-21)
+
+- **Alien Signal for Windows.** A Windows app, with a normal installer:
+  messages with pictures, calls from your computer through Telnyx, call
+  routing (ring groups, queues, opening hours, recording after a notice),
+  contacts with import and duplicates, reports from your own records and
+  Telnyx usage, and automations on missed calls, failed texts and keywords.
+- **Two apps, one licence.** The terminal app is now called Alien Signal
+  Terminal and stays at 2.0.0. Each app keeps its own messages and settings;
+  a licence works for both on the same computer.
+- **Check for updates** in the Windows app, only when you ask. Nothing is
+  downloaded by itself.
+- **Coming:** AI call transcripts and summaries, off until an admin turns
+  them on and picks the provider.
+
+The Windows app's calls, routing and shared organisations were built from
+Telnyx's documentation and haven't been tried on live calls yet.
+
 ## 2.0.0 (2026-12-15)
 
 - **Bandwidth.** Use Telnyx, Bandwidth or both. Each keeps its own keys,

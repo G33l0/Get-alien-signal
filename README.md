@@ -4,7 +4,7 @@
 
 # Alien Signal
 
-**Your business texts, in a terminal.**
+**Your business texts and calls, on Windows or in a terminal.**
 Telnyx or Bandwidth. Read what comes in, reply from the right number, move on.
 
 [![Latest release](https://img.shields.io/github/v/release/G33l0/Get-alien-signal?label=latest&color=39ff14&labelColor=070b09)](https://github.com/G33l0/Get-alien-signal/releases/latest)
@@ -13,7 +13,7 @@ Telnyx or Bandwidth. Read what comes in, reply from the right number, move on.
 ![Price](https://img.shields.io/badge/one%20time-US%2449-39ff14?labelColor=070b09)
 ![README views](https://alien-signal-views.iamg2-career.workers.dev/badge/get-alien-signal.svg)
 
-**[Download 2.0.0](#download)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
+**[Download](#download)** · [All versions](#all-versions) · [Get a licence](#get-a-licence) · [Contact](#contact)
 
 <br>
 
@@ -30,6 +30,18 @@ number's own provider, and the whole thread stays together in Conversations.
 
 There's no website to log in to and no monthly fee to me. You pay once,
 and your texts stay on your machine.
+
+It comes as two apps. Use one or both; one licence covers both on the same
+computer.
+
+- **Alien Signal for Windows** (3.0.0): a Windows app with
+  messages, calls from your computer, call routing, contacts, reports and
+  automations. Installs with a normal installer.
+- **Alien Signal Terminal** (2.0.0): the app that runs in a terminal
+  window, on Windows, Linux and macOS. It's the one in the screenshots below.
+
+Each app keeps its own messages and settings, so installing one never
+changes the other.
 
 ## A quick look
 
@@ -65,7 +77,18 @@ and your texts stay on your machine.
 
 ## Download
 
-**Alien Signal 2.0.0**: Windows · Linux · macOS
+### Alien Signal for Windows 3.0.0
+
+| System | Download |
+|---|---|
+| Windows 10 (version 1809 or later) and 11, 64-bit | [AlienSignal-Setup-3.0.0.exe](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.0/AlienSignal-Setup-3.0.0.exe) |
+
+An installer for your Windows account (no administrator rights). It's
+signed with a self-signed IAMG2 certificate, so Windows may still say it
+doesn't know the publisher. Check the SHA-256 on the release page before you
+run it.
+
+### Alien Signal Terminal 2.0.0
 
 | System | Runs on | Download |
 |---|---|---|
@@ -77,16 +100,16 @@ Always the newest: <https://github.com/G33l0/Get-alien-signal/releases/latest>.
 Every version is on the [Releases page](https://github.com/G33l0/Get-alien-signal/releases)
 and in [the list below](#all-versions).
 
-Each zip holds the app (`AlienSignal.exe` on Windows, `AlienSignal` on Linux
-and macOS), a narrated walkthrough video (about 5 minutes), the licence
-agreement and the third-party notices. It's a single file, with nothing to
-install.
+Each terminal zip holds the app (`AlienSignal.exe` on Windows, `AlienSignal`
+on Linux and macOS), a narrated walkthrough video (about 5 minutes), the
+licence agreement and the third-party notices. It's a single file, with
+nothing to install.
 
 ## Price
 
 ### US$49, one time
 
-- One licence for one device
+- One licence for one device, for both apps
 - Every future update included
 - No subscription
 
@@ -97,17 +120,35 @@ messaging. Cloudflare (optional) is your own account too.
 ## Get a licence
 
 1. Download Alien Signal and open it. It shows your **device code**, which
-   looks like `AS-7KQ2-MX4P-9TRD-H3WC`.
+   looks like `AS-7KQ2-MX4P-9TRD-H3WC` (in the Windows app, on the
+   **Licence** screen).
 2. Send me your device code and your email on
    **[TikTok @iamg33lo](https://www.tiktok.com/@iamg33lo)** or
    **[X @ObileyeG](https://x.com/ObileyeG)**.
 3. Once you've paid, I'll send you a licence token. Paste it when Alien
-   Signal asks for it. It only works on that device.
+   Signal asks for it. It only works on that device, in either app: if the
+   terminal app is already activated, the Windows app uses the same licence
+   by itself.
 
 The app checks once a day that its licence is still valid, and keeps
 working offline for up to 30 days.
 
 ## Setting it up
+
+### Alien Signal for Windows
+
+1. Run `AlienSignal-Setup-3.0.0.exe`. If Windows shows "Windows
+   protected your PC", click **More info**, then **Run anyway**.
+2. Open Alien Signal from the Start menu.
+3. On **Licence**, paste your licence token.
+4. On **Credentials**, add your Telnyx API key. If the terminal app is on
+   the same computer, Alien Signal offers to copy its keys; the terminal
+   keeps its own copy.
+
+It needs Windows 10 (version 1809 or later) or 11, 64-bit, and the Microsoft
+Edge WebView2 Runtime for calls (already part of Windows 11).
+
+### Alien Signal Terminal
 
 1. Unzip it into a folder of its own.
 2. Start it:
@@ -155,6 +196,13 @@ and tested against recorded replies and a test SMPP server, not a live
 account yet. Telnyx is tested live. If something's off with your Bandwidth
 account, message me.
 
+**Is the Windows app tested?**
+It's new. Its screens and its link to the app's engine are covered by
+automated tests, and the engine is the same one the terminal app uses.
+Calls, call routing and shared organisations were built from Telnyx's
+documentation and haven't been tried on live calls yet. If something's off,
+message me.
+
 **Does my computer need to stay on?**
 Only while you want texts to arrive live. With the free cloud relay set up,
 texts are held for 7 days and show up next time you open the app.
@@ -167,11 +215,12 @@ A licence is tied to one device. Message me with your new device code.
 
 ## All versions
 
-| Version | Released | Windows | Linux | macOS |
-|---|---|---|---|---|
-| [2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | 2026-12-15 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-macos-arm64.zip) |
-| [1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | 2026-12-13 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
-| [1.3.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.0) | 2026-12-13 | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip) | - | - |
+| Version | Released | Windows app | Windows | Linux | macOS |
+|---|---|---|---|---|---|
+| [3.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v3.0.0) | 2026-12-21 | [installer](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.0/AlienSignal-Setup-3.0.0.exe) | - | - | - |
+| [2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | 2026-12-15 | - | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-macos-arm64.zip) |
+| [1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | 2026-12-13 | - | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
+| [1.3.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.0) | 2026-12-13 | - | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.0/AlienSignal-1.3.0-windows.zip) | - | - |
 
 Each release lists every zip's SHA-256. To check yours: `Get-FileHash
 .\AlienSignal-*.zip` in PowerShell, `sha256sum AlienSignal-*.zip` on Linux,
@@ -187,6 +236,8 @@ or `shasum -a 256 AlienSignal-*.zip` on macOS.
   profiles and switch between them.
 - **LOA upload to Telnyx.** Telnyx hosted orders are created from the app
   today; the LOA still goes up through the Telnyx portal.
+- **AI help in the Windows app.** Call transcripts and summaries, off until
+  an admin turns them on and picks the provider.
 
 Licence holders get these free.
 
