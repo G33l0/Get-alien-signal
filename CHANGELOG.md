@@ -2,6 +2,33 @@
 
 Each version is on the Releases page with its download.
 
+## 3.0.1 (2026-12-21)
+
+Alien Signal for Windows only; Alien Signal Terminal stays at 2.0.0.
+
+- **Fixes.** The app now starts its engine before the window opens, so it
+  no longer shows "Core offline", and every menu item opens the right screen
+  without freezing. The menu is on the left.
+- **Notifications.** One bell at the top with a count, in place of the
+  status labels. Each notice has a link to the screen that deals with it.
+- **Buy numbers** at Telnyx (with the price before you buy) or Bandwidth,
+  then add them to the app in one click. **Numbers** can now be added,
+  named, marked active and removed in the app.
+- **Hosted numbers.** Check a number, attach the signed LOA and the last
+  bill, and send them to Telnyx or Bandwidth from the app.
+- **Verification.** Your 10DLC brands, campaigns and numbers, and toll-free
+  verification, with the request form sent from the app.
+- **Telnyx set-up and Bandwidth set-up.** Messaging profiles, which profile
+  each number uses, the voice set-up for calls, Bandwidth's numbers and
+  event subscriptions, and account events. Every change is confirmed first.
+- **Missed calls in red**, in the call history, the menu and the bell.
+- **The app's logo** behind every screen and in a start-up animation while
+  the engine starts, and times and states in plain words.
+- **A narrated walkthrough** of every screen, in the Start menu.
+
+The new provider screens were built from Telnyx's and Bandwidth's
+documentation and tested against sample replies, not on a live account yet.
+
 ## 3.0.0 (2026-12-21)
 
 - **Alien Signal for Windows.** A Windows app, with a normal installer:

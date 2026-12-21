@@ -34,9 +34,11 @@ and your texts stay on your machine.
 It comes as two apps. Use one or both; one licence covers both on the same
 computer.
 
-- **Alien Signal for Windows** (3.0.0): a Windows app with
+- **Alien Signal for Windows** (3.0.1): a Windows app with
   messages, calls from your computer, call routing, contacts, reports and
-  automations. Installs with a normal installer.
+  automations. Buy numbers, set up hosted numbers, follow carrier
+  verification and set up your Telnyx or Bandwidth account from the app.
+  Installs with a normal installer.
 - **Alien Signal Terminal** (2.0.0): the app that runs in a terminal
   window, on Windows, Linux and macOS. It's the one in the screenshots below.
 
@@ -77,11 +79,11 @@ changes the other.
 
 ## Download
 
-### Alien Signal for Windows 3.0.0
+### Alien Signal for Windows 3.0.1
 
 | System | Download |
 |---|---|
-| Windows 10 (version 1809 or later) and 11, 64-bit | [AlienSignal-Setup-3.0.0.exe](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.0/AlienSignal-Setup-3.0.0.exe) |
+| Windows 10 (version 1809 or later) and 11, 64-bit | [AlienSignal-Setup-3.0.1.exe](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.1/AlienSignal-Setup-3.0.1.exe) |
 
 An installer for your Windows account (no administrator rights). It's
 signed with a self-signed IAMG2 certificate, so Windows may still say it
@@ -104,6 +106,9 @@ Each terminal zip holds the app (`AlienSignal.exe` on Windows, `AlienSignal`
 on Linux and macOS), a narrated walkthrough video (about 5 minutes), the
 licence agreement and the third-party notices. It's a single file, with
 nothing to install.
+
+The Windows installer also adds a narrated walkthrough of the Windows app to
+the Start menu.
 
 ## Price
 
@@ -137,14 +142,18 @@ working offline for up to 30 days.
 
 ### Alien Signal for Windows
 
-1. Run `AlienSignal-Setup-3.0.0.exe`. If Windows shows "Windows
+1. Run `AlienSignal-Setup-3.0.1.exe`. If Windows shows "Windows
    protected your PC", click **More info**, then **Run anyway**.
 2. Open Alien Signal from the Start menu.
 3. On **Licence**, paste your licence token.
-4. On **Credentials**, add your Telnyx API key, messaging profile ID and
-   number, or your Bandwidth details. If the terminal app is on the same
+4. On **Credentials**, add your Telnyx API key and number, or your
+   Bandwidth details. **Telnyx set-up** and **Bandwidth set-up** do the rest
+   of the account set-up; adding funds and making API keys stay with your
+   provider. If the terminal app is on the same
    computer, Alien Signal offers to copy its keys; the terminal keeps its
    own copy.
+5. Watch the walkthrough: **Start > Alien Signal walkthrough**. It shows
+   every screen for Telnyx and Bandwidth with sample data, in about 7 minutes.
 
 It needs Windows 10 (version 1809 or later) or 11, 64-bit, and the Microsoft
 Edge WebView2 Runtime for calls (already part of Windows 11).
@@ -189,8 +198,10 @@ with STOP opt-outs and your provider's limits. No cold outreach.
 A number whose calls stay with its current carrier while texting runs
 through Telnyx or Bandwidth. It's not porting: your voice service doesn't
 move. Alien Signal checks if a number qualifies, keeps the signed LOA in a
-private folder next to the app, and follows the order. Your provider
-decides; nothing is active until they say so.
+private folder next to the app, and follows the order. In the Windows app,
+the **Hosted numbers** screen sends the signed LOA and the last bill to your
+provider for you. Your provider decides; nothing is active until they
+say so.
 
 **Something not working?**
 Calls and call routing in the Windows app, and Bandwidth, are new. If
@@ -210,6 +221,7 @@ A licence is tied to one device. Message me with your new device code.
 
 | Version | Released | Windows app | Windows | Linux | macOS |
 |---|---|---|---|---|---|
+| [3.0.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v3.0.1) | 2026-12-21 | [installer](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.1/AlienSignal-Setup-3.0.1.exe) | - | - | - |
 | [3.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v3.0.0) | 2026-12-21 | [installer](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.0/AlienSignal-Setup-3.0.0.exe) | - | - | - |
 | [2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | 2026-12-15 | - | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-macos-arm64.zip) |
 | [1.3.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v1.3.1) | 2026-12-13 | - | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v1.3.1/AlienSignal-1.3.1-macos-arm64.zip) |
@@ -227,8 +239,6 @@ or `shasum -a 256 AlienSignal-*.zip` on macOS.
 
 - **Bulk messaging.** Send one message to a list of contacts who opted in,
   with STOP opt-outs, your daily limits and your provider's rules.
-- **Hosted numbers in the Windows app.** Check a landline, attach the signed
-  LOA and last bill, and send them to Telnyx or Bandwidth from the app.
 - **AI help in the Windows app.** Call transcripts and summaries, off until
   an admin turns them on and picks the provider.
 
