@@ -34,7 +34,7 @@ and your texts stay on your machine.
 It comes as two apps. Use one or both; one licence covers both on the same
 computer.
 
-- **Alien Signal for Windows** (3.0.1): a Windows app with
+- **Alien Signal for Windows** (3.1.1): a Windows app with
   messages, calls from your computer, call routing, contacts, reports and
   automations. Buy numbers, set up hosted numbers, follow carrier
   verification and set up your Telnyx or Bandwidth account from the app.
@@ -79,11 +79,11 @@ changes the other.
 
 ## Download
 
-### Alien Signal for Windows 3.0.1
+### Alien Signal for Windows 3.1.1
 
 | System | Download |
 |---|---|
-| Windows 10 (version 1809 or later) and 11, 64-bit | [AlienSignal-Setup-3.0.1.exe](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.1/AlienSignal-Setup-3.0.1.exe) |
+| Windows 10 (version 1809 or later) and 11, 64-bit | [AlienSignal-Setup-3.1.1.exe](https://github.com/G33l0/Get-alien-signal/releases/download/v3.1.1/AlienSignal-Setup-3.1.1.exe) |
 
 An installer for your Windows account (no administrator rights). It's
 signed with a self-signed IAMG2 certificate, so Windows may still say it
@@ -142,7 +142,7 @@ working offline for up to 30 days.
 
 ### Alien Signal for Windows
 
-1. Run `AlienSignal-Setup-3.0.1.exe`. If Windows shows "Windows
+1. Run `AlienSignal-Setup-3.1.1.exe`. If Windows shows "Windows
    protected your PC", click **More info**, then **Run anyway**.
 2. Open Alien Signal from the Start menu.
 3. On **Licence**, paste your licence token.
@@ -208,8 +208,14 @@ Calls and call routing in the Windows app, and Bandwidth, are new. If
 something doesn't work with your account, message me and I'll sort it out.
 
 **Does my computer need to stay on?**
-Only while you want texts to arrive live. With the free cloud relay set up,
+Only while you want texts to arrive live. The Windows app can stay by the clock
+with its window closed, and notifies you of new texts. With the free cloud relay set up,
 texts are held for 7 days and show up next time you open the app.
+
+**How do I update the Windows app?**
+Press **Check for updates** on the Overview screen, then **Update now**. It
+downloads, checks and installs the new version and opens again. (Versions
+before 3.1.1 need the installer one last time.)
 
 **Android?**
 Not as a download yet. Message me if you'd like to run it in Termux.
@@ -221,6 +227,7 @@ A licence is tied to one device. Message me with your new device code.
 
 | Version | Released | Windows app | Windows | Linux | macOS |
 |---|---|---|---|---|---|
+| [3.1.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v3.1.1) | 2026-12-23 | [installer](https://github.com/G33l0/Get-alien-signal/releases/download/v3.1.1/AlienSignal-Setup-3.1.1.exe) | - | - | - |
 | [3.0.1](https://github.com/G33l0/Get-alien-signal/releases/tag/v3.0.1) | 2026-12-21 | [installer](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.1/AlienSignal-Setup-3.0.1.exe) | - | - | - |
 | [3.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v3.0.0) | 2026-12-21 | [installer](https://github.com/G33l0/Get-alien-signal/releases/download/v3.0.0/AlienSignal-Setup-3.0.0.exe) | - | - | - |
 | [2.0.0](https://github.com/G33l0/Get-alien-signal/releases/tag/v2.0.0) | 2026-12-15 | - | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-windows.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-linux-x64.zip) | [zip](https://github.com/G33l0/Get-alien-signal/releases/download/v2.0.0/AlienSignal-2.0.0-macos-arm64.zip) |

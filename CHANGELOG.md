@@ -2,6 +2,31 @@
 
 Each version is on the Releases page with its download.
 
+## 3.1.1 (2026-12-22)
+
+Alien Signal for Windows only; Alien Signal Terminal stays at 2.0.0.
+
+- **Updates inside the app.** Check for updates now downloads the new
+  version, checks that it is genuine, installs it and opens the app again.
+  You run the installer yourself one last time, for this version.
+- **Bandwidth on its own.** Text, receive, buy and host numbers with only a
+  Bandwidth account. **Find my IDs** reads the application, sub-account and
+  location IDs from your account.
+- **Receiving with nothing else to install.** Cloudflare's tunnel program now
+  comes with the app. Receiving turns on with one switch.
+- **Texts while the window is closed.** Choose to keep the app running by the
+  clock, and get a Windows notification for each new text.
+- **Your numbers appear by themselves** from your provider account.
+- **Calls with Bandwidth**, one at a time, once Bandwidth support has turned
+  on BRTC (a beta service) for your account.
+- **Bandwidth's charge reports** on the Reports screen.
+- **Help is now a full manual**, with an index, links, steps for buying and
+  hosting numbers, and a search that suggests answers as you type.
+- **Bug fixes** in every part of the app.
+
+The Bandwidth parts were built from Bandwidth's documentation and tested
+against sample replies, not on a live account yet.
+
 ## 3.0.1 (2026-12-21)
 
 Alien Signal for Windows only; Alien Signal Terminal stays at 2.0.0.
